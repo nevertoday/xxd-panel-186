@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 186｜Nine-cell Geometric Memory Grid: breaks a photo into nine memorable fragments — the whole subject, a structural detail, an action, an object, a material, an environment clue or a symbolic detail — and redraws them as a 3×3 grid of equal cells, each built from flat colour blocks and rectangles, circles, arcs and zigzags with no realistic light or texture, all pointing back to the same theme. Soft, light, low-contrast flat colours such as butter yellow, pale bean green, apricot, misty violet and soft blue sit on warm white paper; the grid is set centrally or slightly high in wide whitespace, with a few words only outside the cells. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-186 or asks for a nine-grid, modular flat geometric or soft-colour memory grid illustration from a photo.",
-  "short_description": "柔色九宫格几何记忆：把照片拆成九个片段，用扁平几何色块排成 3×3 九宫格",
+  "short_description": "九格小片段·扁平色块重画·展厅组画：把照片拆成九个片段，用扁平几何色块排成 3×3 九宫格",
   "zh-CN": {
-    "name": "柔色九宫格几何记忆",
+    "name": "九格小片段·扁平色块重画·展厅组画",
+    "old_name": "柔色九宫格几何记忆",
+    "open": "逛完一处地方，脑子里留下的也就是几段零碎画面。它把照片拆成九个淡彩方格，码在白底上。",
+    "points": [
+      {
+        "title": "人和倒影接成一条线",
+        "text": "弧形天桥那张，原照片里人正从水泥墙前走过。成品把人和倒影拆成上下两格。视线先落在上排深色人影上，再顺着水波滑到正中央。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "角落的指路牌成了铭牌",
+        "text": "水泥连廊那张，暗墙上的小标记换了差事。出口字样本来只管指路，这里居中放进右中格，四角点出墙孔。其余八格都是没字的色块画，这块平正铭牌正好给整组格子断出停顿。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "做九宫格，别把一张照片平均切九刀。像凑近了一处处看：一格画栏杆，一格画倒影，一格只留半面墙。九个小画面各管一处，拼起来还是同一个地方。",
+    "trick_prompt": "暖白底3×3九宫格，留宽白边；原图拆成九个片段，用低饱和扁平色块与几何分区重画；少量标题放格子外，不逐格说明。",
+    "when": "拍到线条利落、局部丰富的场景时用：斜阳走廊、长台阶、反光水面或窗影。",
     "tagline": "把照片拆成九个记忆片段，用柔和的扁平几何色块排成一个九宫格。",
     "look": "照片被拆成九个值得记住的片段，排成一个 3×3 九宫格：主体整体、局部结构、动作、器物、材质、环境线索或某个象征细节各占一格，但都指向同一个主题。每格用扁平色块和矩形、圆形、弧形、折线拼出形体，没有真实光影和纹理。颜色是暖白纸底上的奶油黄、浅豆绿、粉杏、雾紫、柔蓝等柔和平涂色。九宫格缩在版面中央或略偏上，四周大片留白，几个字词只放在格子外面。",
     "traits": ["3×3 九宫格", "扁平几何色块", "柔和低饱和色", "暖白纸面", "格外留白"],
