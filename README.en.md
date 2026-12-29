@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 186｜Nine-cell Geometric Memory Grid
+# XXD Panel 186｜Nine-Grid Snippets · Flat-Colour Repainting · Gallery Series
 
 **Breaks a photo into nine remembered fragments, arranged as a grid of soft flat geometric colour blocks.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+After a walk through a place, what stays in your mind is a handful of scattered scenes. Here, the photo is broken into nine softly coloured squares and arranged on a white background.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="A person and their reflection form a line"><br><strong>A person and their reflection form a line</strong><br>In the original photo of the curved footbridge, a person walks past a concrete wall. The finished piece puts the person and their reflection in two squares, one above the other. Your eye lands first on the dark figure above, then follows the ripples down to the centre.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="A corner sign becomes a plaque"><br><strong>A corner sign becomes a plaque</strong><br>In the concrete passage image, a small mark on the dark wall serves a different purpose. The exit sign, which was only there to point the way, sits centred in the middle-right square, with wall holes picked out at the four corners. The other eight squares are wordless colour-block scenes; this clean, square plaque gives the grid a moment of pause.</td>
+  </tr>
+</table>
+
+**Steal this trick:** When you make a nine-square grid, don't slice one photo into nine equal pieces. Look at it up close, one spot at a time: one square for a railing, one for a reflection, one with just half a wall. Each little scene takes care of one detail, and together they still make the same place.
+
+Copy this line:
+
+> Warm-white background, 3×3 grid of nine squares, wide white margins; break the original image into nine fragments and repaint them with low-saturation flat colour blocks and geometric divisions; a little title text outside the squares, no captions for individual squares.
+
+**When to use it:** Use this for scenes with crisp lines and plenty of details: a sunlit corridor, a long staircase, a reflective water surface or shadows from a window.
+
+**Formerly:** Nine-cell Geometric Memory Grid<br>**Keywords:** 3×3 grid · Flat geometric blocks · Soft muted colour · Warm white paper · Whitespace around the grid
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 186 prompt.
 
-- **What it looks like:** Your photo is split into nine fragments worth remembering and laid out as a 3×3 grid: the whole subject, a structural detail, an action, an object, a material, a clue about the setting or a symbolic detail each take one cell, yet all point to the same theme. Each cell is built from flat colour blocks and rectangles, circles, arcs and zigzags, with no realistic light or texture. The colours are soft flat tones such as butter yellow, pale bean green, apricot, misty violet and soft blue on warm white paper. The grid is shrunk into the centre or slightly above it, with wide whitespace around it and a few words placed only outside the cells.
-- **Keywords:** 3×3 grid · Flat geometric blocks · Soft muted colour · Warm white paper · Whitespace around the grid
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

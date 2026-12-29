@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 186"
   short_description: "九格小片段·扁平色块重画·展厅组画：把照片拆成九个片段，用扁平几何色块排成 3×3 九宫格"
-  default_prompt: "Use $xxd-panel-186 to turn my photo into Nine-cell Geometric Memory Grid artwork."
+  default_prompt: "Use $xxd-panel-186 to turn my photo into Nine-Grid Snippets artwork."
